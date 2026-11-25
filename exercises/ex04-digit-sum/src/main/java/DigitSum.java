@@ -29,3 +29,4 @@ public class DigitSum {
        }
        return total;
     }
+}
