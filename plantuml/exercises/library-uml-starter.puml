@@ -42,9 +42,14 @@ abstract class Item {
 
 ' TODO: add the arrows between all of your types.
 
-class Book
-class DVD
-class ReferenceItem
+class Book {
+}
+
+class DVD {
+}
+
+class ReferenceItem {
+}
 
 class Member {
   - memberNumber : String
