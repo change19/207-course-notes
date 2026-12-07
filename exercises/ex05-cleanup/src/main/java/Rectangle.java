@@ -1,14 +1,26 @@
+/**
+ * A rectangle with a width and a height
+ */
 public class Rectangle {
     private double width;
     private double height;
 
+    /**
+     * Construct rectangle
+     * @param w rectangle's width
+     * @param h rectangle's height
+     */
     public Rectangle(double w,double h){
-        this.width=w;
-        this.height=h;
+        this.width = w;
+        this.height = h;
     }
-
+    
+    /**
+     * Calculates rectangle's area
+     * @return the rectangle's area
+     */
     public double area(){
-        return width*height;
+        return width * height;
     }
 
     /**
@@ -20,10 +32,12 @@ public class Rectangle {
       height = height * factor;
     }
 
+    /**
+     * Checks the area of the rectangle in comparison to another
+     * @param rectangle to compare
+     * @return whether this rectangle is larger
+     */
     public boolean isLargerThan(Rectangle other){
-        if(area() > other.area())
-            return true;
-        else
-            return false;
+        return area() > other.area()
     }
 }
